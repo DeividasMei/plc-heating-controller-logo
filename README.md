@@ -1,0 +1,1 @@
+# plc-heating-controller-logo
